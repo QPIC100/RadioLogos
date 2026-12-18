@@ -1,5 +1,5 @@
 # الصيغة: اسم الإذاعة | اسم ملف البوستر في GitHub | رابط البث المباشر
-Middle East Radio | MiddleEast_Radio.png | https://live.eu-north-1a.cf.dmcdn.net/sec2(q-zVaX0ohPUMi0oqjNf9Jq7Tg_a0unxy-c4A5H8kdUngfDRNVr8a1Z26lbwiBQZyjSWh054zedQbNwwnh-sE-TICtXso2JiywYOwjflVRRbZMiAa8bUaPFTTIKP1d4LlaDnyX5dAcIDU0aQKkd6LlP4lA_-kglDIAedzu911723W1kgyZsvO0DfKD-olFJ8l)/dm/006/3/x8n6drt/s/live-aac-64.m3u8#cell=lcf-eu-north-1a
+MiddleEast Radio | MiddleEast_Radio.png | https://live.eu-north-1a.cf.dmcdn.net/sec2(q-zVaX0ohPUMi0oqjNf9Jq7Tg_a0unxy-c4A5H8kdUngfDRNVr8a1Z26lbwiBQZyjSWh054zedQbNwwnh-sE-TICtXso2JiywYOwjflVRRbZMiAa8bUaPFTTIKP1d4LlaDnyX5dAcIDU0aQKkd6LlP4lA_-kglDIAedzu911723W1kgyZsvO0DfKD-olFJ8l)/dm/006/3/x8n6drt/s/live-aac-64.m3u8#cell=lcf-eu-north-1a
 On Sport FM | on_sport_fm.png?v=2 | https://carina.streamerr.co:2020/stream/OnSportFM
 Arab Mix FM (Backup) | arab_mix_fm.png?v=2 | https://stream.zeno.fm/wvqgc9kb1d0uv
 Ashams Radio | ashams_radio.png?v=2 | https://cdna.streamgates.net/Ashams/Live/icecast.audio
