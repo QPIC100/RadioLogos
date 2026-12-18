@@ -24,3 +24,4 @@ iBM Radio Lebanon | ibm_radio_lebanon.png?v=2 | https://stream.zeno.fm/spcnwtyvy
 Alhaan Radio | alhaan_radio.png?v=2 | https://stream.zeno.fm/xqwnzun05hhvv
 Abdel Baset FM | Abdel_Baset_fm.png | https://stream.zeno.fm/1a2fm4ytp68uv
 Nogoum FM 100.6 | nogoum_fm.png | https://audio.nrpstream.com/listen/nogoumfm/radio.mp3
+radio sotak | radio_sotak.png | https://radio.radiosotak.com/sotak_mp3
