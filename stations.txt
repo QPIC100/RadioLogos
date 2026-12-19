@@ -23,6 +23,6 @@ Mahraganat FM | mahraganat_fm.png?v=2 | https://stream.zeno.fm/yfxqtkttflkuv
 iBM Radio Lebanon | ibm_radio_lebanon.png?v=2 | https://stream.zeno.fm/spcnwtyvyc9uv
 Alhaan Radio | alhaan_radio.png?v=2 | https://stream.zeno.fm/xqwnzun05hhvv
 Abdel Baset FM | Abdel_Baset_fm.png | https://stream.zeno.fm/1a2fm4ytp68uv
-Nogoum FM 100.6 | nogoum_fm.png | https://audio.nrpstream.com/listen/nogoumfm/radio.mp3
+Nogoum FM 100.6 | nogoum_fm.png | https://www.nogoumfm.net/live-radio-stream
 radio sotak | radio_sotak.png | https://radio.radiosotak.com/sotak_mp3
 Sha3by 95 FM | Sha3by_95_FM.png | https://radio95.radioca.st/;
