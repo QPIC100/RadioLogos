@@ -28,3 +28,4 @@ radio sotak | radio_sotak.png | https://radio.radiosotak.com/sotak_mp3
 Sha3by 95 FM | Sha3by_95_FM.png | https://radio95.radioca.st/;
 Sha3by FM | Sha3by_FM.png | https://radio95.radioca.st/stream
 Arab DJ | Arab_DJ.png | https://node-07.zeno.fm/na3vpvn10qruv
+Radio ALAyaam | Radio_ALAyaam.png | https://stream-178.surfernetwork.com/1gbtxgd0gchvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxZ2J0eGdkMGdjaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJLRnJ0MVZXbFN1R2R1cTgtTUNTX0xBIiwiaWF0IjoxNzk3NjQzNDMxLCJleHAiOjE3OTc2NDM0OTF9.iINiGtjM3X22fci8ML2DWug92sd-53u0CTCh14F0LO0
