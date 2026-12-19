@@ -27,3 +27,4 @@ Nogoum FM 100.6 | nogoum_fm.png | https://www.nogoumfm.net/live-radio-stream
 radio sotak | radio_sotak.png | https://radio.radiosotak.com/sotak_mp3
 Sha3by 95 FM | Sha3by_95_FM.png | https://radio95.radioca.st/;
 Sha3by FM | Sha3by_FM.png | https://radio95.radioca.st/stream
+Arab DJ | Arab_DJ.png | https://node-07.zeno.fm/na3vpvn10qruv
