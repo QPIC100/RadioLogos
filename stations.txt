@@ -23,3 +23,4 @@ iBM Radio Lebanon | ibm_radio_lebanon.png | https://stream-281.surfernetwork.com
 Alhaan Radio | alhaan_radio.png | https://stream-284.surfernetwork.com/xqwnzun05hhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4cXduenVuMDVoaHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJWVm1JOHRkQVJSMjBULThTcVpvdkdBIiwiaWF0IjoxNzk2Mjc5NTE4LCJleHAiOjE3OTYyNzk1Nzh9.pTcCFxxH3uTjbY-xIu1R3dGn7oGyfZdVU9mEggsiyDs
 Nogoum FM 100.6 | nogoum_fm.png | https://www.nogoumfm.net/live-radio-stream/
 NRJ Egypt FM 92.1 | nrj_egypt.png | https://nrjstreaming.ahmed-melege.com/nrjegypt
+Shaabi FM 95.0 | shaabi_fm.png | https://radio95.radioca.st/;
