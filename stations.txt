@@ -1,26 +1,24 @@
-# الصيغة: اسم الإذاعة | اسم ملف البوستر في GitHub | رابط البث المباشر
-On Sport FM | on_sport_fm.png | https://carina.streamerr.co:2020/stream/OnSportFM
-Arab Mix FM (Backup) | arab_mix_fm.png | https://stream.zeno.fm/wvqgc9kb1d0uv
-Ashams Radio | ashams_radio.png | https://cdna.streamgates.net/Ashams/Live/icecast.audio
-Makan Radio | makan_radio.png | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3?dist=tunein
-El Radio 9090 FM | radio_9090.png | https://9090streaming.mobtada.com/9090FMEGYPT
-Nagham FM 105.3 | nagham_fm.png | https://ahmsamir.radioca.st/stream
-Mega FM 92.7 | mega_fm.png | https://megafm927.radioca.st/stream
-Radio Hits 88.2 | radio_hits.png | https://radiohits882.radioca.st/;
-Radio 90s FM | radio90s.png | https://eu1.fastcast4u.com/proxy/prontofm?mp=/1
-Egypt On Air | eg_on_air.png | https://onair.egonair.com/8004/stream
-Panorama FM | panorama_fm.png | https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index_7.m3u8
-Umm Kulthum songs echo RADIO | umm_kulthum_echo.png | https://stream-176.surfernetwork.com/xu1k6s61rxhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4dTFrNnM2MXJ4aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJNX1lIT29FZ1NHR1FHNFRPYlJfV19BIiwiaWF0IjoxNzk2MjQyNTQ0LCJleHAiOjE3OTYyNDI2MDR9.MGTzgbX9S8LyhOgI5a52TphDhe7dtEB0dhZxq4t8nP0
-Vintage Radio | vintage_radio.png | https://stream-282.surfernetwork.com/ctmapun6ot5vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjdG1hcHVuNm90NXZ2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJ5eGJvcXd3NFJySzJ5UXhqeXM0WHR3IiwiaWF0IjoxNzkzOTg4Mzc1LCJleHAiOjE3OTM5ODg0MzV9.irnf2wVvHXLh0i_RlywDAcSzt2_f5Kv8bmTGmBemwKA
-Umm Kolthoum Radio | umm_kolthoum_radio.png | https://live.eu-north-1b.cf.dmcdn.net/sec2(40zsAJCOc-6tmuNKOnAb26LegHK7MIfOgn0FoUYY6bvN_s8wj5iA8Vvk6JuTOMSeBhIj44krpWpnxxvQY-CII5Pqx0jPw0aQWdPi_Q-0xF0RABO1wXd-PUnMVCh-jHKEw8lEYkzScUFdvY8nschGjsGcmJIe6zXUkVYVq1zHZp-xD3BFny-fR8A5Ukv6rgFT)/dm/002/3/x8n6drt/s/live-aac-128.m3u8#cell=lcf-eu-north-1b
-Voice of the Past Radio | voice_of_the_past.png | https://stream-177.surfernetwork.com/r0z3h6ac2wzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyMHozaDZhYzJ3enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJyTlRlUFlFR1FyYVJwVkduRGVreTJRIiwiaWF0IjoxNzk2Mjc3MTk5LCJleHAiOjE3OTYyNzcyNTl9.tnQgLJnTCl1bkRCGTFxLx-FzLJ_fMiEPxUC7N9wcGrE
-Fairuz Radio | fairuz_radio.png | https://stream-175.surfernetwork.com/cii8qesqq5xvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjaWk4cWVzcXE1eHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJhejhoQzE4RlRoS2NzY0duSmppeFNRIiwiaWF0IjoxNzk0NzkzOTk2LCJleHAiOjE3OTQ3OTQwNTZ9.QYdgEnf2CcMlXlGIC8NyGgWtHIpN8GzrWMr_8kF83K0
-UM KALTHUM FM | um_kalthum_fm.png | https://stream-179.surfernetwork.com/yn114zz2p48uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bjExNHp6MnA0OHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJsZHZaSXpCSlJXYXhJZExjLW1zd3N3IiwiaWF0IjoxNzkzOTgzMjM2LCJleHAiOjE3OTM5ODMyOTZ9.qkhHSR83eP9eOtKvRJYNMJMZ5NsX8Eas8-NZNZLPC8Q
-Fairuz FM | fairuz_fm.png | https://stream-177.surfernetwork.com/24ydgrmvpg8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIyNHlkZ3JtdnBnOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJyNjV0N3VZOFNCbWx4TUR2T3dyb1pRIiwiaWF0IjoxNzk0ODE3MDUxLCJleHAiOjE3OTQ4MTcxMTF9.a3gzyARsuFU5kzYkL4wwlKFINnQZJJUzNft4XtB_M3M
-Shaabi FM | shaabi_fm.png | https://radio95.radioca.st/;
-Mahraganat FM | mahraganat_fm.png | https://stream-179.surfernetwork.com/yfxqtkttflkuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5ZnhxdGt0dGZsa3V2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI0dFR4RmRFaVNuS1JVQWxULUNzeGhRIiwiaWF0IjoxNzk0Nzc3Njc0LCJleHAiOjE3OTQ3Nzc3MzR9.5P4rURKDvo3Yaq8Z_zXgrpExM966JJJaI8XvWXKBWeA
-iBM Radio Lebanon | ibm_radio_lebanon.png | https://stream-281.surfernetwork.com/spcnwtyvyc9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzcGNud3R5dnljOXV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJTZGlyc3hvZVN1eW9VUDJhY2VRVFN3IiwiaWF0IjoxNzk2Mjc5MzYyLCJleHAiOjE3OTYyNzk0MjJ9.gEMfrTXwsCE-W21nvAooTNFFF4EVbW-DL9G_4Pem9No
-Alhaan Radio | alhaan_radio.png | https://stream-284.surfernetwork.com/xqwnzun05hhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4cXduenVuMDVoaHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJWVm1JOHRkQVJSMjBULThTcVpvdkdBIiwiaWF0IjoxNzk2Mjc5NTE4LCJleHAiOjE3OTYyNzk1Nzh9.pTcCFxxH3uTjbY-xIu1R3dGn7oGyfZdVU9mEggsiyDs
-Nogoum FM 100.6 | nogoum_fm.png | https://www.nogoumfm.net/live-radio-stream/
-NRJ Egypt FM 92.1 | nrj_egypt.png | https://nrjstreaming.ahmed-melege.com/nrjegypt
-Shaabi FM 95.0 | shaabi_fm.png | https://radio95.radioca.st/;
+# الصيغة: اسم الإذاعة | البوستر المربع (1:1) | الخلفية العريضة (16:9) | رابط البث المباشر
+On Sport FM | on_sport_fm.png | on_sport_fm_fanart.jpg | https://carina.streamerr.co:2020/stream/OnSportFM
+Arab Mix FM (Backup) | arab_mix_fm.png | arab_mix_fm_fanart.jpg | https://stream.zeno.fm/wvqgc9kb1d0uv
+Ashams Radio | ashams_radio.png | ashams_radio_fanart.jpg | https://cdna.streamgates.net/Ashams/Live/icecast.audio
+Makan Radio | makan_radio.png | makan_radio_fanart.jpg | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3?dist=tunein
+El Radio 9090 FM | radio_9090.png | radio_9090_fanart.jpg | https://9090streaming.mobtada.com/9090FMEGYPT
+Nagham FM 105.3 | nagham_fm.png | nagham_fm_fanart.jpg | https://ahmsamir.radioca.st/stream
+Mega FM 92.7 | mega_fm.png | mega_fm_fanart.jpg | https://megafm927.radioca.st/stream
+Radio Hits 88.2 | radio_hits.png | radio_hits_fanart.jpg | https://radiohits882.radioca.st/;
+Radio 90s FM | radio90s.png | radio90s_fanart.jpg | https://eu1.fastcast4u.com/proxy/prontofm?mp=/1
+Egypt On Air | eg_on_air.png | eg_on_air_fanart.jpg | https://onair.egonair.com/8004/stream
+Panorama FM | panorama_fm.png | panorama_fm_fanart.jpg | https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index_7.m3u8
+Umm Kulthum songs echo RADIO | umm_kulthum_echo.png | umm_kulthum_echo_fanart.jpg | https://stream-176.surfernetwork.com/xu1k6s61rxhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4dTFrNnM2MXJ4aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJNX1lIT29FZ1NHR1FHNFRPYlJfV19BIiwiaWF0IjoxNzk2MjQyNTQ0LCJleHAiOjE3OTYyNDI2MDR9.MGTzgbX9S8LyhOgI5a52TphDhe7dtEB0dhZxq4t8nP0
+Vintage Radio | vintage_radio.png | vintage_radio_fanart.jpg | https://stream-282.surfernetwork.com/ctmapun6ot5vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjdG1hcHVuNm90NXZ2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJ5eGJvcXd3NFJySzJ5UXhqeXM0WHR3IiwiaWF0IjoxNzkzOTg4Mzc1LCJleHAiOjE3OTM5ODg0MzV9.irnf2wVvHXLh0i_RlywDAcSzt2_f5Kv8bmTGmBemwKA
+Umm Kolthoum Radio | umm_kolthoum_radio.png | umm_kolthoum_radio_fanart.jpg | https://live.eu-north-1b.cf.dmcdn.net/sec2(40zsAJCOc-6tmuNKOnAb26LegHK7MIfOgn0FoUYY6bvN_s8wj5iA8Vvk6JuTOMSeBhIj44krpWpnxxvQY-CII5Pqx0jPw0aQWdPi_Q-0xF0RABO1wXd-PUnMVCh-jHKEw8lEYkzScUFdvY8nschGjsGcmJIe6zXUkVYVq1zHZp-xD3BFny-fR8A5Ukv6rgFT)/dm/002/3/x8n6drt/s/live-aac-128.m3u8#cell=lcf-eu-north-1b
+Voice of the Past Radio | voice_of_the_past.png | voice_of_the_past_fanart.jpg | https://stream-177.surfernetwork.com/r0z3h6ac2wzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyMHozaDZhYzJ3enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJyTlRlUFlFR1FyYVJwVkduRGVreTJRIiwiaWF0IjoxNzk2Mjc3MTk5LCJleHAiOjE3OTYyNzcyNTl9.tnQgLJnTCl1bkRCGTFxLx-FzLJ_fMiEPxUC7N9wcGrE
+Fairuz Radio | fairuz_radio.png | fairuz_radio_fanart.jpg | https://stream-175.surfernetwork.com/cii8qesqq5xvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjaWk4cWVzcXE1eHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJhejhoQzE4RlRoS2NzY0duSmppeFNRIiwiaWF0IjoxNzk0NzkzOTk2LCJleHAiOjE3OTQ3OTQwNTZ9.QYdgEnf2CcMlXlGIC8NyGgWtHIpN8GzrWMr_8kF83K0
+UM KALTHUM FM | um_kalthum_fm.png | um_kalthum_fm_fanart.jpg | https://stream-179.surfernetwork.com/yn114zz2p48uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bjExNHp6MnA0OHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJsZHZaSXpCSlJXYXhJZExjLW1zd3N3IiwiaWF0IjoxNzkzOTgzMjM2LCJleHAiOjE3OTM5ODMyOTZ9.qkhHSR83eP9eOtKvRJYNMJMZ5NsX8Eas8-NZNZLPC8Q
+Fairuz FM | fairuz_fm.png | fairuz_fm_fanart.jpg | https://stream-177.surfernetwork.com/24ydgrmvpg8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIyNHlkZ3JtdnBnOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJyNjV0N3VZOFNCbWx4TUR2T3dyb1pRIiwiaWF0IjoxNzk0ODE3MDUxLCJleHAiOjE3OTQ4MTcxMTF9.a3gzyARsuFU5kzYkL4wwlKFINnQZJJUzNft4XtB_M3M
+Shaabi FM 95.0 | shaabi_fm.png | shaabi_fm_fanart.jpg | https://radio95.radioca.st/;
+Mahraganat FM | mahraganat_fm.png | mahraganat_fm_fanart.jpg | https://stream-179.surfernetwork.com/yfxqtkttflkuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5ZnhxdGt0dGZsa3V2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI0dFR4RmRFaVNuS1JVQWxULUNzeGhRIiwiaWF0IjoxNzk0Nzc3Njc0LCJleHAiOjE3OTQ3Nzc3MzR9.5P4rURKDvo3Yaq8Z_zXgrpExM966JJJaI8XvWXKBWeA
+iBM Radio Lebanon | ibm_radio_lebanon.png | ibm_radio_lebanon_fanart.jpg | https://stream-281.surfernetwork.com/spcnwtyvyc9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzcGNud3R5dnljOXV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJTZGlyc3hvZVN1eW9VUDJhY2VRVFN3IiwiaWF0IjoxNzk2Mjc5MzYyLCJleHAiOjE3OTYyNzk0MjJ9.gEMfrTXwsCE-W21nvAooTNFFF4EVbW-DL9G_4Pem9No
+Alhaan Radio | alhaan_radio.png | alhaan_radio_fanart.jpg | https://stream-284.surfernetwork.com/xqwnzun05hhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4cXduenVuMDVoaHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJWVm1JOHRkQVJSMjBULThTcVpvdkdBIiwiaWF0IjoxNzk2Mjc5NTE4LCJleHAiOjE3OTYyNzk1Nzh9.pTcCFxxH3uTjbY-xIu1R3dGn7oGyfZdVU9mEggsiyDs
+Nogoum FM 100.6 | nogoum_fm.png | nogoum_fm_fanart.jpg | https://audio.nrpstream.com/listen/nogoumfm/radio.mp3
