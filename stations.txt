@@ -1,33 +1,24 @@
 # الصيغة: اسم الإذاعة | اسم ملف البوستر في GitHub | رابط البث المباشر
-MiddleEast Radio | MiddleEast_Radio.png | https://live.eu-north-1a.cf.dmcdn.net/sec2(q-zVaX0ohPUMi0oqjNf9Jq7Tg_a0unxy-c4A5H8kdUngfDRNVr8a1Z26lbwiBQZyjSWh054zedQbNwwnh-sE-TICtXso2JiywYOwjflVRRbZMiAa8bUaPFTTIKP1d4LlaDnyX5dAcIDU0aQKkd6LlP4lA_-kglDIAedzu911723W1kgyZsvO0DfKD-olFJ8l)/dm/006/3/x8n6drt/s/live-aac-64.m3u8#cell=lcf-eu-north-1a
-On Sport FM | on_sport_fm.png?v=2 | https://carina.streamerr.co:2020/stream/OnSportFM
-Arab Mix FM (Backup) | arab_mix_fm.png?v=2 | https://stream.zeno.fm/wvqgc9kb1d0uv
-Ashams Radio | ashams_radio.png?v=2 | https://cdna.streamgates.net/Ashams/Live/icecast.audio
-Makan Radio | makan_radio.png?v=2 | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3?dist=tunein
-El Radio 9090 FM | radio_9090.png?v=2 | https://9090streaming.mobtada.com/9090FMEGYPT
-Nagham FM 105.3 | nagham_fm.png?v=2 | https://ahmsamir.radioca.st/stream
-Mega FM 92.7 | mega_fm.png?v=2 | https://megafm927.radioca.st/stream
-Radio Hits 88.2 | radio_hits.png?v=2 | https://radiohits882.radioca.st/;
-Radio 90s FM | radio90s.png?v=2 | https://eu1.fastcast4u.com/proxy/prontofm?mp=/1
-Egypt On Air | eg_on_air.png?v=2 | https://onair.egonair.com/8004/stream
-Panorama FM | panorama_fm.png?v=2 | https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index_7.m3u8
-Umm Kulthum songs echo RADIO | umm_kulthum_echo.png?v=2 | https://stream.zeno.fm/xu1k6s61rxhvv
-Vintage Radio | vintage_radio.png?v=2 | https://stream.zeno.fm/ctmapun6ot5vv
-Umm Kolthoum Radio | umm_kolthoum_radio.png?v=2 | https://live.eu-north-1b.cf.dmcdn.net/sec2(40zsAJCOc-6tmuNKOnAb26LegHK7MIfOgn0FoUYY6bvN_s8wj5iA8Vvk6JuTOMSeBhIj44krpWpnxxvQY-CII5Pqx0jPw0aQWdPi_Q-0xF0RABO1wXd-PUnMVCh-jHKEw8lEYkzScUFdvY8nschGjsGcmJIe6zXUkVYVq1zHZp-xD3BFny-fR8A5Ukv6rgFT)/dm/002/3/x8n6drt/s/live-aac-128.m3u8#cell=lcf-eu-north-1b
-Voice of the Past Radio | voice_of_the_past.png?v=2 | https://stream.zeno.fm/r0z3h6ac2wzuv
-Fairuz Radio | fairuz_radio.png?v=2 | https://stream.zeno.fm/cii8qesqq5xvv
-UM KALTHUM FM | um_kalthum_fm.png?v=2 | https://stream.zeno.fm/yn114zz2p48uv
-Fairuz FM | fairuz_fm.png?v=2 | https://stream.zeno.fm/24ydgrmvpg8uv
-Shaabi FM | shaabi_fm.png?v=2 | https://radio95.radioca.st/;
-Mahraganat FM | mahraganat_fm.png?v=2 | https://stream.zeno.fm/yfxqtkttflkuv
-iBM Radio Lebanon | ibm_radio_lebanon.png?v=2 | https://stream.zeno.fm/spcnwtyvyc9uv
-Alhaan Radio | alhaan_radio.png?v=2 | https://stream.zeno.fm/xqwnzun05hhvv
-Abdel Baset FM | Abdel_Baset_fm.png | https://stream.zeno.fm/1a2fm4ytp68uv
-Nogoum FM 100.6 | nogoum_fm.png | https://www.nogoumfm.net/live-radio-stream
-radio sotak | radio_sotak.png | https://radio.radiosotak.com/sotak_mp3
-Sha3by 95 FM | Sha3by_95_FM.png | https://radio95.radioca.st/;
-Sha3by FM | Sha3by_FM.png | https://radio95.radioca.st/stream
-Arab DJ | Arab_DJ.png | https://node-07.zeno.fm/na3vpvn10qruv
-Radio ALAyaam | Radio_ALAyaam.png | https://stream-178.surfernetwork.com/1gbtxgd0gchvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxZ2J0eGdkMGdjaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJLRnJ0MVZXbFN1R2R1cTgtTUNTX0xBIiwiaWF0IjoxNzk3NjQzNDMxLCJleHAiOjE3OTc2NDM0OTF9.iINiGtjM3X22fci8ML2DWug92sd-53u0CTCh14F0LO0
-ABC Zaman | ABC_Zaman.png | https://stream.zeno.fm/tb47xcqv1zhvv
-Makan FM | Makan_FM.png | https://stream.zeno.fm/06w0wdnegphvv
+On Sport FM | on_sport_fm.png | https://carina.streamerr.co:2020/stream/OnSportFM
+Arab Mix FM (Backup) | arab_mix_fm.png | https://stream.zeno.fm/wvqgc9kb1d0uv
+Ashams Radio | ashams_radio.png | https://cdna.streamgates.net/Ashams/Live/icecast.audio
+Makan Radio | makan_radio.png | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3?dist=tunein
+El Radio 9090 FM | radio_9090.png | https://9090streaming.mobtada.com/9090FMEGYPT
+Nagham FM 105.3 | nagham_fm.png | https://ahmsamir.radioca.st/stream
+Mega FM 92.7 | mega_fm.png | https://megafm927.radioca.st/stream
+Radio Hits 88.2 | radio_hits.png | https://radiohits882.radioca.st/;
+Radio 90s FM | radio90s.png | https://eu1.fastcast4u.com/proxy/prontofm?mp=/1
+Egypt On Air | eg_on_air.png | https://onair.egonair.com/8004/stream
+Panorama FM | panorama_fm.png | https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index_7.m3u8
+Umm Kulthum songs echo RADIO | umm_kulthum_echo.png | https://stream-176.surfernetwork.com/xu1k6s61rxhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4dTFrNnM2MXJ4aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJNX1lIT29FZ1NHR1FHNFRPYlJfV19BIiwiaWF0IjoxNzk2MjQyNTQ0LCJleHAiOjE3OTYyNDI2MDR9.MGTzgbX9S8LyhOgI5a52TphDhe7dtEB0dhZxq4t8nP0
+Vintage Radio | vintage_radio.png | https://stream-282.surfernetwork.com/ctmapun6ot5vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjdG1hcHVuNm90NXZ2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJ5eGJvcXd3NFJySzJ5UXhqeXM0WHR3IiwiaWF0IjoxNzkzOTg4Mzc1LCJleHAiOjE3OTM5ODg0MzV9.irnf2wVvHXLh0i_RlywDAcSzt2_f5Kv8bmTGmBemwKA
+Umm Kolthoum Radio | umm_kolthoum_radio.png | https://live.eu-north-1b.cf.dmcdn.net/sec2(40zsAJCOc-6tmuNKOnAb26LegHK7MIfOgn0FoUYY6bvN_s8wj5iA8Vvk6JuTOMSeBhIj44krpWpnxxvQY-CII5Pqx0jPw0aQWdPi_Q-0xF0RABO1wXd-PUnMVCh-jHKEw8lEYkzScUFdvY8nschGjsGcmJIe6zXUkVYVq1zHZp-xD3BFny-fR8A5Ukv6rgFT)/dm/002/3/x8n6drt/s/live-aac-128.m3u8#cell=lcf-eu-north-1b
+Voice of the Past Radio | voice_of_the_past.png | https://stream-177.surfernetwork.com/r0z3h6ac2wzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyMHozaDZhYzJ3enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJyTlRlUFlFR1FyYVJwVkduRGVreTJRIiwiaWF0IjoxNzk2Mjc3MTk5LCJleHAiOjE3OTYyNzcyNTl9.tnQgLJnTCl1bkRCGTFxLx-FzLJ_fMiEPxUC7N9wcGrE
+Fairuz Radio | fairuz_radio.png | https://stream-175.surfernetwork.com/cii8qesqq5xvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjaWk4cWVzcXE1eHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJhejhoQzE4RlRoS2NzY0duSmppeFNRIiwiaWF0IjoxNzk0NzkzOTk2LCJleHAiOjE3OTQ3OTQwNTZ9.QYdgEnf2CcMlXlGIC8NyGgWtHIpN8GzrWMr_8kF83K0
+UM KALTHUM FM | um_kalthum_fm.png | https://stream-179.surfernetwork.com/yn114zz2p48uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bjExNHp6MnA0OHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJsZHZaSXpCSlJXYXhJZExjLW1zd3N3IiwiaWF0IjoxNzkzOTgzMjM2LCJleHAiOjE3OTM5ODMyOTZ9.qkhHSR83eP9eOtKvRJYNMJMZ5NsX8Eas8-NZNZLPC8Q
+Fairuz FM | fairuz_fm.png | https://stream-177.surfernetwork.com/24ydgrmvpg8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIyNHlkZ3JtdnBnOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJyNjV0N3VZOFNCbWx4TUR2T3dyb1pRIiwiaWF0IjoxNzk0ODE3MDUxLCJleHAiOjE3OTQ4MTcxMTF9.a3gzyARsuFU5kzYkL4wwlKFINnQZJJUzNft4XtB_M3M
+Shaabi FM | shaabi_fm.png | https://radio95.radioca.st/;
+Mahraganat FM | mahraganat_fm.png | https://stream-179.surfernetwork.com/yfxqtkttflkuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5ZnhxdGt0dGZsa3V2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI0dFR4RmRFaVNuS1JVQWxULUNzeGhRIiwiaWF0IjoxNzk0Nzc3Njc0LCJleHAiOjE3OTQ3Nzc3MzR9.5P4rURKDvo3Yaq8Z_zXgrpExM966JJJaI8XvWXKBWeA
+iBM Radio Lebanon | ibm_radio_lebanon.png | https://stream-281.surfernetwork.com/spcnwtyvyc9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzcGNud3R5dnljOXV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJTZGlyc3hvZVN1eW9VUDJhY2VRVFN3IiwiaWF0IjoxNzk2Mjc5MzYyLCJleHAiOjE3OTYyNzk0MjJ9.gEMfrTXwsCE-W21nvAooTNFFF4EVbW-DL9G_4Pem9No
+Alhaan Radio | alhaan_radio.png | https://stream-284.surfernetwork.com/xqwnzun05hhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4cXduenVuMDVoaHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJWVm1JOHRkQVJSMjBULThTcVpvdkdBIiwiaWF0IjoxNzk2Mjc5NTE4LCJleHAiOjE3OTYyNzk1Nzh9.pTcCFxxH3uTjbY-xIu1R3dGn7oGyfZdVU9mEggsiyDs
+Nogoum FM 100.6 | nogoum_fm.png | https://audio.nrpstream.com/listen/nogoumfm/radio.mp3
