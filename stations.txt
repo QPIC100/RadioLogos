@@ -24,3 +24,4 @@ Nogoum FM 100.6 | nogoum_fm.png | https://audio.nrpstream.com/listen/nogoumfm/ra
 Mazaj FM | Mazaj_fm.png | Mazaj_fanart.jpg | https://cast1.soundcast.ca:8443/mazaj
 RadioJoie | RadioJoie.png | RadioJoie_fanart.jpg | https://stream.zeno.fm/ubyd6d9chuhvv
 LBI Radio | LBI_Radio.png | LBI_Radio_fanart.jpg | https://live.lbiradio.com/listen/station_1/1
+LBI Hits | LBI_Hits.png | LBI_Hits_fanart.jpg | https://lbihits-lbnet2.radioca.st/stream
