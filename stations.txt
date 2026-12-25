@@ -6,7 +6,6 @@ Makan Radio | makan_radio.png | makan_radio_fanart.jpg | https://playerservices.
 El Radio 9090 FM | radio_9090.png | radio_9090_fanart.jpg | https://9090streaming.mobtada.com/9090FMEGYPT
 Nagham FM 105.3 | nagham_fm.png | nagham_fm_fanart.jpg | https://ahmsamir.radioca.st/stream
 Mega FM 92.7 | mega_fm.png | mega_fm_fanart.jpg | https://megafm927.radioca.st/stream
-Radio Hits 88.2 | radio_hits.png | https://radiohits882.radioca.st/;
 Radio Hits 88.2 | radio_hits.png | radio_hits_fanart.jpg | https://radiohits882.radioca.st/;
 Egypt On Air | eg_on_air.png | https://onair.egonair.com/8004/stream
 Panorama FM | panorama_fm.png | https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index_7.m3u8
@@ -22,4 +21,5 @@ Mahraganat FM | mahraganat_fm.png | https://stream-179.surfernetwork.com/yfxqtkt
 iBM Radio Lebanon | ibm_radio_lebanon.png | https://stream-281.surfernetwork.com/spcnwtyvyc9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzcGNud3R5dnljOXV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJTZGlyc3hvZVN1eW9VUDJhY2VRVFN3IiwiaWF0IjoxNzk2Mjc5MzYyLCJleHAiOjE3OTYyNzk0MjJ9.gEMfrTXwsCE-W21nvAooTNFFF4EVbW-DL9G_4Pem9No
 Alhaan Radio | alhaan_radio.png | https://stream-284.surfernetwork.com/xqwnzun05hhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4cXduenVuMDVoaHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJWVm1JOHRkQVJSMjBULThTcVpvdkdBIiwiaWF0IjoxNzk2Mjc5NTE4LCJleHAiOjE3OTYyNzk1Nzh9.pTcCFxxH3uTjbY-xIu1R3dGn7oGyfZdVU9mEggsiyDs
 Nogoum FM 100.6 | nogoum_fm.png | https://audio.nrpstream.com/listen/nogoumfm/radio.mp3
- Mazaj FM | Mazaj_fm.png | Mazaj_fanart.jpg | https://cast1.soundcast.ca:8443/mazaj
+Mazaj FM | Mazaj_fm.png | Mazaj_fanart.jpg | https://cast1.soundcast.ca:8443/mazaj
+RadioJoie | RadioJoie.png | RadioJoie_fanart.jpg | https://stream.zeno.fm/ubyd6d9chuhvv
