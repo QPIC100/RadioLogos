@@ -1,13 +1,13 @@
 # الصيغة: اسم الإذاعة | البوستر المربع (1:1) | رابط البث المباشر (أو 4 خانات عند وجود خلفية عريضة)
-On Sport FM | on_sport_fm.png | https://carina.streamerr.co:2020/stream/OnSportFM
-Arab Mix FM (Backup) | arab_mix_fm.png | https://stream.zeno.fm/wvqgc9kb1d0uv
-Ashams Radio | ashams_radio.png | https://cdna.streamgates.net/Ashams/Live/icecast.audio
-Makan Radio | makan_radio.png | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3?dist=tunein
-El Radio 9090 FM | radio_9090.png | https://9090streaming.mobtada.com/9090FMEGYPT
-Nagham FM 105.3 | nagham_fm.png | https://ahmsamir.radioca.st/stream
-Mega FM 92.7 | mega_fm.png | https://megafm927.radioca.st/stream
+On Sport FM | on_sport_fm.png | on_sport_fm_fanart.jpg | https://carina.streamerr.co:2020/stream/OnSportFM
+Arab Mix FM (Backup) | arab_mix_fm.png | arab_mix_fm_fanart.jpg | https://stream.zeno.fm/wvqgc9kb1d0uv
+Ashams Radio | ashams_radio.png | ashams_radio_fanart.jpg | https://cdna.streamgates.net/Ashams/Live/icecast.audio
+Makan Radio | makan_radio.png | makan_radio_fanart.jpg | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3?dist=tunein
+El Radio 9090 FM | radio_9090.png | radio_9090_fanart.jpg | https://9090streaming.mobtada.com/9090FMEGYPT
+Nagham FM 105.3 | nagham_fm.png | nagham_fm_fanart.jpg | https://ahmsamir.radioca.st/stream
+Mega FM 92.7 | mega_fm.png | mega_fm_fanart.jpg | https://megafm927.radioca.st/stream
 Radio Hits 88.2 | radio_hits.png | https://radiohits882.radioca.st/;
-Radio 90s FM | radio90s.png | https://eu1.fastcast4u.com/proxy/prontofm?mp=/1
+Radio Hits 88.2 | radio_hits.png | radio_hits_fanart.jpg | https://radiohits882.radioca.st/;
 Egypt On Air | eg_on_air.png | https://onair.egonair.com/8004/stream
 Panorama FM | panorama_fm.png | https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index_7.m3u8
 Umm Kulthum songs echo RADIO | umm_kulthum_echo.png | https://stream-176.surfernetwork.com/xu1k6s61rxhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4dTFrNnM2MXJ4aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJNX1lIT29FZ1NHR1FHNFRPYlJfV19BIiwiaWF0IjoxNzk2MjQyNTQ0LCJleHAiOjE3OTYyNDI2MDR9.MGTzgbX9S8LyhOgI5a52TphDhe7dtEB0dhZxq4t8nP0
