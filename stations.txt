@@ -36,4 +36,5 @@ Ashohra Radio | ashohra_radio.png | ashohra_radio_fanart.jpg | إذاعة الش
 Makan FM | makan_FM.png | makan_FM_fanart.jpg | الفنية، الثقافية، الدينية، الرياضية، الاجتماعية، الاقتصادية وغيرها | https://stream.zeno.fm/06w0wdnegphvv
 ABC - Alhaan Zaman | ABC_Zaman.png | abc_zaman_fanart.jpg | طرب الزمن الجميل — إذاعة إلكترونية من بيروت تبث مختارات من أجمل أغاني الطرب العربي الأصيل لكبار الفنانين | https://stream.zeno.fm/tb47xcqv1zhvv
 Middle East Radio 89.5 FM | MiddleEast_Radio.png | middle_east_fanart.jpg | إذاعة الشرق الأوسط 89.5 FM — إذاعة مصرية منوعة تابعة للهيئة الوطنية للإعلام تبث الموسيقى والبرامج الخفيفة | https://live.eu-north-1a.cf.dmcdn.net/sec2(tKGdSGVl8CMxNeVsxax7INWj_BXBPoto2Af4BxK7iIXerVmjQhEKi8is95KNjLSvzeIPYsGZ7BnXB0I-9a7ZjIN2N4tt7r7OY800hWBp1ohNs6xS7HWG5N7TMnxeqr38nhOFtAazE8LK610F1eU7Vl05P4Ama_tq73MTgYCCFrUIKU60dXMGV3JAdvmLPFse)/dm/006/3/x8n6drt/s/live-aac-128.m3u8#cell=lcf-eu-north-1a
-Maspero Radio Live | barnamg_aam.png | barnamg_aam_fanart.jpg | البوابة الرسمية لإذاعات الهيئة الوطنية للإعلام (ماسبيرو) — بث مباشر لجميع الإذاعات المصرية | https://www.dailymotion.com/user/NMA
+Maspero Radio Live | barnamg_aam.png | barnamg_aam_fanart.jpg | البوابة الرسمية لإذاعات الهيئة الوطنية للإعلام (ماسبيرو) — بث مباشر لجميع الإذاعات المصرية | https://www.maspero.eg/radio
+
