@@ -21,8 +21,7 @@ Stream over 30 Egyptian and Arab radio channels directly inside Kodi with custom
 
 # 📻 إضافة الراديو المصري والعربي لبرنامج كودي (`v2.8.1`)
 
-**[⬇️ اضغط هنا لتحميل ملف المستودع مباشرة (`repository.qpic100.zip`)](https://githubusercontent.com)**
-
+**[⬇️ اضغط هنا لتحميل ملف المستودع مباشرة (`repository.qpic100.zip`)
 استمع لأكثر من 30 إذاعة مصرية وعربية مباشرة داخل برنامج Kodi مع تصميمات بصرية احترافية وتحديثات تلقائية.
 
 ## ✨ المميزات
