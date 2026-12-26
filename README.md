@@ -1,7 +1,7 @@
 # 📻 Arabic Radio Kodi Add-on (`v2.8.1`)
 
-**[⬇️ Click here to download the Repository directly (`repository.qpic100.zip`)](https://githubusercontent.com)**
-
+**[⬇️ Click here to download the Repository directly (`repository.qpic100.zip`)
+https://raw.githubusercontent.com/QPIC100/RadioLogos/main/repository.qpic100.zip
 Stream over 30 Egyptian and Arab radio channels directly inside Kodi with custom artwork and automatic updates.
 
 ## ✨ Highlights
