@@ -37,3 +37,4 @@ Makan FM | makan_FM.png | makan_FM_fanart.jpg | إذاعة مكان FM — بث 
 ABC - Alhaan Zaman | ABC_Zaman.png | abc_zaman_fanart.jpg | طرب الزمن الجميل — إذاعة إلكترونية من بيروت تبث مختارات من أجمل أغاني الطرب العربي الأصيل | https://stream.zeno.fm/tb47xcqv1zhvv
 Warda Al-Jazairia Echo Radio | warda_echo.png | warda_echo_fanart.jpg | صدى أغاني وردة الجزائرية — بث متواصل لأجمل روائع وحفلات أميرة الطرب العربي بتقنية صدى الصوت | https://stream.zeno.fm/5277mqf2sxhvv
 Tarab Radio Station | tarab_radio.png | tarab_radio_fanart.jpg | إذاعة طرب راديو — باقة متواصلة من أجمل أغاني الطرب الأصيل وروائع الزمن الجميل وذكريات الماضي | https://stream.zeno.fm/fy8achbq97zuv
+Colors FM | colors_fm.png | colors_fm_fanart.jpg | راديو ألوان إف إم — راديو شبابي مصري متنوع لأحدث الأغاني العربية والأجنبية والبرامج الشبابية | https://stream.zeno.fm/g21n8qvxhchvv
