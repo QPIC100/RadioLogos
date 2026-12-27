@@ -1,5 +1,4 @@
-# 📻 Arabic Radio Kodi Add-on (`v2.8.1`)
-
+# 📻 Arabic Radio Kodi Add-on
 **[⬇️ Click here to download the Repository directly (`repository.qpic100.zip`)
 https://raw.githubusercontent.com/QPIC100/RadioLogos/main/repository.qpic100.zip
 
@@ -15,11 +14,11 @@ Stream over 30 Egyptian and Arab radio channels directly inside Kodi with custom
 1. Click the download link above to save **`repository.qpic100.zip`** to your device.
 2. Open **Kodi** and go to **Settings** > **Add-ons** > **Install from zip file**.
 3. Pick `repository.qpic100.zip` to add the official repository.
-4. Go to **Install from repository** > **QPIC100 Arabic Radio Repository** > **Music add-ons** > **Arabic Radio** (`v2.8.1`) and click **Install**.
+4. Go to **Install from repository** > **QPIC100 Arabic Radio Repository** > **Music add-ons** > **Arabic Radio** and click **Install**.
 
 ---
 
-# 📻 إضافة الراديو المصري والعربي لبرنامج كودي (`v2.8.1`)
+# 📻 إضافة الراديو المصري والعربي لبرنامج كودي (``)
 
 **[⬇️ اضغط هنا لتحميل ملف المستودع مباشرة (`[repository.qpic100.zip](https://raw.githubusercontent.com/QPIC100/RadioLogos/main/repository.qpic100.zip
 
@@ -35,4 +34,4 @@ Stream over 30 Egyptian and Arab radio channels directly inside Kodi with custom
 1. اضغط على رابط التحميل المباشر بالأعلى لحفظ ملف **`repository.qpic100.zip`** على جهازك.
 2. افتح برنامج **Kodi** واذهب إلى **Settings** > **Add-ons** > **Install from zip file**.
 3. اختر ملف `repository.qpic100.zip` لتثبيت المستودع الرسمي.
-4. ادخل إلى **Install from repository** > **QPIC100 Arabic Radio Repository** > **Music add-ons** > **Arabic Radio** (`v2.8.1`) واضغط **Install**.
+4. ادخل إلى **Install from repository** > **QPIC100 Arabic Radio Repository** > **Music add-ons** > **Arabic Radio** ) واضغط **Install**.
