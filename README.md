@@ -4,6 +4,8 @@
 
 A cloud-powered Kodi audio repository and add-on designed to stream the best **Egyptian and Arab live radio stations** directly in Kodi with high-resolution square posters (`1:1`), widescreen fanart (`16:9`), station descriptions, and auto-colored bold station titles optimized for big-screen TV skins such as **Arctic Fuse 3**.
 
+📥 **[Download QPIC100 Arabic Radio Repository (ZIP)](https://github.com)**
+
 ---
 
 ## ✨ Key Features
@@ -19,11 +21,11 @@ A cloud-powered Kodi audio repository and add-on designed to stream the best **E
 ## 🚀 How to Install in Kodi
 
 1. Open **Kodi** and go to **Settings** (gear icon) > **File manager**.
-2. Select **Add source** > click `<None>` and enter the exact repository URL:
+2. Select **Add source** > click `<None>` and enter the exact repository source URL:
    ```text
    https://github.io
    ```
-   *(Or download the repository zip directly from the [GitHub Repository](https://github.com) main page: `repository.qpic100-1.0.0.zip`).*
+   *(Or download the repository zip directly from the link above: `repository.qpic100-1.0.0.zip`).*
 3. Name the source **`QPIC100 Radio`** and click **OK**.
 4. Go back to the Kodi home screen and open **Add-ons** > **Install from zip file**.
 5. Select **`QPIC100 Radio`** and install **`repository.qpic100-1.0.0.zip`**.
@@ -36,6 +38,8 @@ A cloud-powered Kodi audio repository and add-on designed to stream the best **E
 # 📻 مستودع وإضافة الإذاعات العربية والمصرية لبرنامج Kodi
 
 مستودع وإضافة سحابية لبرنامج **Kodi** تتيح لك الاستماع إلى نخبة من أشهر **الإذاعات المصرية والعربية المباشرة** بجودة عالية، مع تصميم احترافي يضم بوسترات مربعة (`1:1`) وخلفيات عريضة (`16:9` Fanart) ونبذة تعريفية لكل إذاعة، بالإضافة إلى عرض أسماء الإذاعات بالخط العريض وألوان متناسقة مريحة للعين على شاشات التلفزيون الكبيرة وواجهة **Arctic Fuse 3**.
+
+📥 **[تحميل ملف المستودع مباشرة (ZIP)](https://github.com)**
 
 ---
 
@@ -52,11 +56,11 @@ A cloud-powered Kodi audio repository and add-on designed to stream the best **E
 ## 🚀 طريقة التثبيت في برنامج Kodi
 
 1. افتح برنامج **Kodi** واذهب إلى **الإعدادات (Settings)** > **مدير الملفات (File manager)**.
-2. اختر **إضافة مصدر (Add source)** > اضغط على `<None>` وأدخل رابط المستودع التالي:
+2. اختر **إضافة مصدر (Add source)** > اضغط على `<None>` وأدخل رابط مصدر المستودع التالي:
    ```text
    https://github.io
    ```
-   *(أو قم بتحميل ملف المستودع مباشرة من الصفحة الرئيسية في [مستودع GitHub](https://github.com) باسم `repository.qpic100-1.0.0.zip`).*
+   *(أو قم بتحميل ملف المستودع مباشرة من الرابط أعلاه باسم `repository.qpic100-1.0.0.zip`).*
 3. سمِّ المصدر **`QPIC100 Radio`** واضغط **OK**.
 4. ارجع إلى القائمة الرئيسية واذهب إلى **الإضافات (Add-ons)** > **التثبيت من ملف مضغوط (Install from zip file)**.
 5. اختر **`QPIC100 Radio`** ثم اضغط على ملف **`repository.qpic100-1.0.0.zip`** لتثبيت المستودع.
