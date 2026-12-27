@@ -4,7 +4,7 @@
 
 A cloud-powered Kodi audio repository and add-on designed to stream the best **Egyptian and Arab live radio stations** directly in Kodi with high-resolution square posters (`1:1`), widescreen fanart (`16:9`), station descriptions, and auto-colored bold station titles optimized for big-screen TV skins such as **Arctic Fuse 3**.
 
-![Arabic Radio Cover](https://githubusercontent.com)
+📥 **[Download QPIC100 Arabic Radio Repository (ZIP)](https://github.com)**
 
 **
 
