@@ -5,6 +5,7 @@
 A cloud-powered Kodi audio repository and add-on designed to stream the best **Egyptian and Arab live radio stations** directly in Kodi with high-resolution square posters (`1:1`), widescreen fanart (`16:9`), station descriptions, and auto-colored bold station titles optimized for big-screen TV skins such as **Arctic Fuse 3**.
 
 📥 **[Download QPIC100 Arabic Radio Repository (ZIP)](https://github.com)**
+**
 
 ---
 
@@ -38,8 +39,8 @@ A cloud-powered Kodi audio repository and add-on designed to stream the best **E
 # 📻 مستودع وإضافة الإذاعات العربية والمصرية لبرنامج Kodi
 
 مستودع وإضافة سحابية لبرنامج **Kodi** تتيح لك الاستماع إلى نخبة من أشهر **الإذاعات المصرية والعربية المباشرة** بجودة عالية، مع تصميم احترافي يضم بوسترات مربعة (`1:1`) وخلفيات عريضة (`16:9` Fanart) ونبذة تعريفية لكل إذاعة، بالإضافة إلى عرض أسماء الإذاعات بالخط العريض وألوان متناسقة مريحة للعين على شاشات التلفزيون الكبيرة وواجهة **Arctic Fuse 3**.
-
-📥 **[تحميل ملف المستودع مباشرة (ZIP)](https://github.com)**
+](https://github.com)**
+📥 **[تحميل مستودع الإذاعات العربية والمصرية مباشرة (ZIP)](https://github.com)**
 
 ---
 
