@@ -23,7 +23,8 @@ A cloud-powered Kodi audio repository and add-on designed to stream the best **E
    ```text
    https://github.io
    ```
-   *(Or download the repository zip directly from the [GitHub Repository](https://github.com) main page:📥 **[Download QPIC100 Arabic Radio Repository (ZIP)](https://github.com)**
+   *(Or download the repository zip directly from the [GitHub Repository](https://github.com) main page:[📥 **[Download QPIC100 Arabic Radio Repository (ZIP)](https://github.com)**](https://github.com/QPIC100/RadioLogos/raw/main/repository.qpic100-1.0.0.zip
+)
 
 3. Name the source **`QPIC100 Radio`** and click **OK**.
 4. Go back to the Kodi home screen and open **Add-ons** > **Install from zip file**.
