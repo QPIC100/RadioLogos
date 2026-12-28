@@ -39,3 +39,4 @@ Warda Al-Jazairia Echo Radio | warda_echo.png | warda_echo_fanart.jpg | صدى �
 Tarab Radio Station | tarab_radio.png | tarab_radio_fanart.jpg | إذاعة طرب راديو — باقة متواصلة من أجمل أغاني الطرب الأصيل وروائع الزمن الجميل وذكريات الماضي | https://stream.zeno.fm/fy8achbq97zuv
 Colors FM | colors_fm.png | colors_fm_fanart.jpg | راديو ألوان إف إم — راديو شبابي مصري متنوع لأحدث الأغاني العربية والأجنبية والبرامج الشبابية | https://stream.zeno.fm/g21n8qvxhchvv
 Radio Awtar FM | awtar_fm.png | awtar_fm_fanart.jpg | راديو أوتار إف إم — عيش طعم المزيكا وأجمل الأغاني العربية والموسيقى الشرقية على مدار الساعة | https://stream.zeno.fm/jfx5qw4xpc8tv
+ABC Radio | abc_radio.png | abc_radio_fanart.jpg | إذاعة ABC راديو (بيروت، لبنان) — بث متواصل لأجمل الأغاني العربية والبوب والهيتس وموسيقى الرقص على مدار الساعة | https://stream.zeno.fm/siof0jpv9pbvv
