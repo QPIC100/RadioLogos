@@ -43,3 +43,4 @@ ABC Radio | abc_radio.png | abc_radio_fanart.jpg | إذاعة ABC راديو (ب
 Click FM Lebanon | click_fm_lebanon.png | click_fm_lebanon_fanart.jpg | كليك إف إم لبنان 101.1 — محطة إذاعية لبنانية تبث مزيجاً من الموسيقى العربية المستقلة والعالمية والأخبار والبرامج المتنوعة على مدار الساعة | https://cast1.soundcast.ca:8443/clickfmlebanon
 Rotana FM Lebanon | rotana_fm_lebanon.png | rotana_fm_lebanon_fanart.jpg | روتانا إف إم لبنان 102.1 (غيّر جوّك) — محطة إذاعية موسيقية من بيروت تبث أجمل الأغاني العربية الحديثة والكلاسيكية والبرامج الحوارية والترفيهية على مدار الساعة | https://radiofinder.ca/rotana.php
 Sawt AlHob2 | Sawt_AlHob2.png | Sawt_AlHob2_fanart.jpg | صوت الحب — إذاعة رومانسية تبث أعذب الأغاني العاطفية والكلاسيكية الهادئة | https://www.dailymotion.com/video/x8n6dyz
+إذاعة الأغاني | al_aghani.png | al_aghani_fanart.jpg | إذاعة الأغاني المصرية 105.8 (ماسبيرو) — بث مباشر لروائع الطرب الأصيل وأجمل الأغاني العربية الكلاسيكية | https://www.dailymotion.com/video/x8n6dyz
