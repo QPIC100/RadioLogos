@@ -1,5 +1,5 @@
 # الصيغة: اسم الإذاعة | البوستر المربع (1:1) | الخلفية العريضة (16:9) | النبذة التعريفية | رابط البث المباشر
-On Sport FM | on_sport_fm.png | on_sport_fm_fanart.jpg | إذاعة رياضية مصرية متخصصة في نقل المباريات والبرامج التحليلية على تردد 93.7 FM | https://carina.streamerr.co:2020/stream/OnSportFM
+On Sport FM | on_sport_fm.png | on_sport_fm_fanart.jpg | إذاعة رياضية مصرية متخصصة في نقل المباريات والبرامج التحليلية على تردد 93.7 FM | https://streema.com/radios/ONsport_FM
 Arab Mix FM (Backup) | arab_mix_fm.png | arab_mix_fm_fanart.jpg | تشكيلة متواصلة من أحدث الأغاني العربية والموسيقى الشبابية على مدار الساعة | https://stream.zeno.fm/wvqgc9kb1d0uv
 Ashams Radio | ashams_radio.png | ashams_radio_fanart.jpg | إذاعة الشمس تبث أحدث الأغاني العربية والبرامج المنوعة والأخبار على مدار اليوم | https://cdna.streamgates.net/Ashams/Live/icecast.audio
 Makan Radio | makan_radio.png | makan_radio_fanart.jpg | إذاعة مكان تبث باقة من الأغاني العربية الكلاسيكية والمعاصرة والبرامج الثقافية | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3?dist=tunein
