@@ -47,4 +47,5 @@ Fenn Radio | fenn_radio.png | fenn_radio_fanart.jpg | راديو فن (تونس)
 Sham FM | sham_fm.png | sham_fm_fanart.jpg | إذاعة شام إف إم (سوريا) — من أشهر الإذاعات السورية وأوسعها انتشاراً منذ انطلاقها عام 2007؛ تبث البرامج الفنية والاجتماعية المتنوعة وأجمل الأغاني العربية والقديمة على مدار الساعة | https://radioshamfm.grtvstream.com:8400/stream
 OXYGEN Radio | oxygen_radio.png | oxygen_radio_fanart.jpg | أوكسيجن راديو لبنان (بيروت) — نفس جديد في البث الإذاعي؛ محطة إذاعية تبث مزيجاً من الموسيقى العربية والعالمية وأغاني البوب والهيتس والرقص على مدار الساعة | https://stream.zeno.fm/bxb675sx5hhvv
 Old Radio | old_radio.png | old_radio_fanart.jpg | راديو أيام زمان (Old Radio) — بث متواصل على مدار الساعة لروائع أغاني الزمن الجميل والطرب العربي القديم، مع باقة من البرامج الثقافية والترفيهية المنوعة | https://usa19.fastcast4u.com/adeem
+Quran Kareem Radio Cairo | quran_cairo.png | quran_cairo_fanart.jpg | إذاعة القرآن الكريم من القاهرة (98.2 FM) — بث مباشر على مدار الساعة لتلاوات كبار القراء المصريين والبرامج الدينية والتراثية العريقة | https://stream.zeno.fm/4x4f43v52hhvv
 
