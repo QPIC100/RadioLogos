@@ -51,6 +51,6 @@ Quran Kareem Radio Cairo | quran_cairo.png | quran_cairo_fanart.jpg | إذاعة
 Men Radio FM | radio_al_rijal.png | radio_al_rijal_fanart.jpg | راديو الرجال FM (مصر) — أول راديو متخصص للرجال؛ يبث البرامج الحوارية والاجتماعية والرياضية والمنوعات الغنائية على مدار الساعة | https://stream.zeno.fm/wrfc0nkbl2wuv
 Kareem Radio | kareem_radio.png | kareem_radio_fanart.jpg | كريم راديو (Kareem Radio) — بث متواصل لأقوى أغاني الراب العربي والإيقاعات الشبابية الحديثة على مدار الساعة | https://stream.zeno.fm/gjldwt7i6biuv
 Lamet Masryeen Radio | lamet_masryeen.png | lamet_masryeen_fanart.jpg | لمة مصريين راديو (Lamet Masryeen Radio) — إذاعة شبابية مصرية تبث أقوى أغاني الراب المصري والعربي والإيقاعات الشبابية على مدار الساعة | https://stream.zeno.fm/trcqfprkzn8tv
-EMYS Online Radio | emys_radio.png | emys_radio_fanart.jpg | إذاعة أونلاين (وزارة الشباب والرياضة المصرية) — إذاعة رقمية تبث الحلقات والبرامج الشبابية والرياضية والتثقيفية على مدار الساعة | https://livestreaming.addonline.net/LiveRadio/index.php/stream/player/widget
+EMYS Online Radio | emys_radio.png | emys_radio_fanart.jpg | إذاعة أونلاين (وزارة الشباب والرياضة المصرية) — إذاعة رقمية تبث الحلقات والبرامج الشبابية والرياضية والتثقيفية على مدار الساعة | https://livestreaming.addonline.net/LiveRadio/index.php/stream
 
 
