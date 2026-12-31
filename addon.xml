@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.audio.arabicradio" name="Arabic Radio" version="2.8.10" provider-name="QPIC100">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.inputstreamhelper" optional="true"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>audio</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Egyptian and Arab Live Radio</summary>
+    <description lang="en_GB">Stream Egyptian and Arab radio stations directly in Kodi with custom artwork, widescreen fanart, and bold colored station titles.</description>
+    <platform>all</platform>
+    <assets>
+      <icon>logo.png</icon>
+      <fanart>cover.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
