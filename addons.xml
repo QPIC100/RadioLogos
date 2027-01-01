@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.qpic100" name="QPIC100 Repository" version="1.0.5" provider-name="QPIC100">
+    <extension point="xbmc.addon.repository" name="QPIC100 Repository">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/QPIC100/RadioLogos/main/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/QPIC100/RadioLogos/main/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/QPIC100/RadioLogos/main/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">QPIC100 Arabic Radio Repository</summary>
+        <summary lang="ar_SA">مستودع الإذاعات العربية - QPIC100</summary>
+        <description lang="en_GB">Official repository for Arabic and Egyptian live radio stations on Kodi.</description>
+        <description lang="ar_SA">المستودع الرسمي للإذاعات العربية والمصرية المباشرة على كودي.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>repo_logo.png</icon>
+            <fanart>repo_cover.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.audio.arabicradio" name="Arabic Radio" version="2.8.18" provider-name="QPIC100">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>audio</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Arabic and Egyptian Live Radio Stations</summary>
+        <summary lang="ar_SA">الإذاعات العربية والمصرية المباشرة</summary>
+        <description lang="en_GB">Listen to a wide selection of live Egyptian and Arabic radio stations with custom artwork.</description>
+        <description lang="ar_SA">استمع إلى باقة متنوعة من الإذاعات المصرية والعربية المباشرة مع بوسترات وخلفيات مخصصة.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>logo.png</icon>
+            <fanart>cover.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+</addons>
