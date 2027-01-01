@@ -52,6 +52,7 @@ Men Radio FM | radio_al_rijal.png | radio_al_rijal_fanart.jpg | راديو ال�
 Kareem Radio | kareem_radio.png | kareem_radio_fanart.jpg | كريم راديو (Kareem Radio) — بث متواصل لأقوى أغاني الراب العربي والإيقاعات الشبابية الحديثة على مدار الساعة | https://stream.zeno.fm/gjldwt7i6biuv
 Lamet Masryeen Radio | lamet_masryeen.png | lamet_masryeen_fanart.jpg | لمة مصريين راديو (Lamet Masryeen Radio) — إذاعة شبابية مصرية تبث أقوى أغاني الراب المصري والعربي والإيقاعات الشبابية على مدار الساعة | https://stream.zeno.fm/trcqfprkzn8tv
 Aghani Aghani 87.9 FM | aghani_aghani.png | aghani_aghani_fanart.jpg | أغاني أغاني (87.9 FM) — إذاعة لبنانية رائدة تبث من بيروت أحدث الأغاني العربية والأخبار الفنية والترفيهية، وحائزة على رقم غينيس القياسي لأطول بث إذاعي مباشر (46 ساعة) | https://streaming.nrjaudio.fm/ou6pfgxp336f
+Sawt El Noujoum 95.9 FM | sawt_el_noujoum.png | sawt_el_noujoum_fanart.jpg | إذاعة صوت النجوم (95.9 FM) — تأسست في 27 حزيران 1989 كواحدة من أول خمس محطات مرخصة في لبنان، تقدم برامج منوعة وتمزج بين الأغاني اللبنانية والمصرية الكلاسيكية والألحان الخليجية وأحدث الأغاني العالمية | https://radiozahle.net/proxy/rzoldies/;stream/1
 
 
 
