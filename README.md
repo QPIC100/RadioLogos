@@ -35,4 +35,4 @@ An official, lightweight **Kodi** repository featuring **50+ live Egyptian and A
 
 ### 📦 الإصدارات الحالية / Current Versions
 * **Repository (`repository.qpic100`):** `v2.0.0`
-* **Add-on (`plugin.audio.arabicradio`):** `v3.0.1`
+* **Add-on (`plugin.audio.arabicradio`):** `3.0.2`
