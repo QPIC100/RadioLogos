@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+    <addon id="repository.qpic100" name="QPIC100 Repository" version="2.0.0" provider-name="QPIC100">
+        <extension point="xbmc.addon.repository" name="QPIC100 Repository">
+            <dir>
+                <info compressed="false">https://raw.githubusercontent.com/QPIC100/RadioLogos/main/addons.xml</info>
+                <checksum>https://raw.githubusercontent.com/QPIC100/RadioLogos/main/addons.xml.md5</checksum>
+                <datadir zip="true">https://raw.githubusercontent.com/QPIC100/RadioLogos/main/</datadir>
+            </dir>
+        </extension>
+        <extension point="xbmc.addon.metadata">
+            <summary lang="en">Arabic &amp; Egyptian Radio Repository</summary>
+            <description lang="en">Official Kodi repository for Arabic and Egyptian live radio stations.</description>
+            <platform>all</platform>
+            <assets>
+                <icon>repo_logo.png</icon>
+                <fanart>repo_cover.jpg</fanart>
+            </assets>
+        </extension>
+    </addon>
+    <addon id="plugin.audio.arabicradio" name="Arabic Radio" version="3.0.5" provider-name="QPIC100">
+        <requires>
+            <import addon="xbmc.python" version="3.0.0"/>
+        </requires>
+        <extension point="xbmc.python.pluginsource" library="default.py">
+            <provides>audio</provides>
+        </extension>
+        <extension point="xbmc.addon.metadata">
+            <summary lang="en">Arabic &amp; Egyptian Live Radio Stations</summary>
+            <summary lang="ar">إذاعات مصر والعالم العربي المباشرة</summary>
+            <description lang="en">Official free-to-air Arabic and Egyptian live radio streams with custom posters and fanart.</description>
+            <description lang="ar">بث مباشر لأشهر الإذاعات المصرية والعربية الرسمية مجاناً وبدون إعلانات مع بوسترات وخلفيات عالية الدقة.</description>
+            <platform>all</platform>
+            <assets>
+                <icon>logo.png</icon>
+                <fanart>cover.jpg</fanart>
+            </assets>
+        </extension>
+    </addon>
+</addons>
