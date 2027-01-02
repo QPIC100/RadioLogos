@@ -1,6 +1,4 @@
-![Arabic Radio Cover](fanart.jpg)
-
-![QPIC100 Arabic Radio Repository](https://githubusercontent.com)
+![QPIC100 Arabic Radio Repository](https://raw.githubusercontent.com/QPIC100/RadioLogos/main/fanart.jpg)
 
 # 📻 QPIC100 Arabic & Egyptian Radio Repository for Kodi
 
@@ -13,7 +11,8 @@ An official, lightweight **Kodi** repository featuring **50+ live Egyptian and A
 ### 📥 طريقة التثبيت / How to Install
 
 1. **حمّل ملف المستودع مباشرةً / Download the Repository ZIP:**
-   👉 **[Download repository.qpic100-2.0.0.zip](https://github.com)**
+   👉 **[Download repository.qpic100-2.0.0.zip](https://github.com/QPIC100/RadioLogos/raw/main/repository.qpic100-2.0.0.zip)**
+
 2. افتح برنامج **Kodi** واذهب إلى **Add-ons** > **Install from zip file**.
 3. اختر ملف **`repository.qpic100-2.0.0.zip`** الذي قمت بتحميله وانتظر إشعار تثبيت المستودع.
 4. اذهب إلى **Install from repository** > **QPIC100 Repository** > **Music add-ons** > **Arabic Radio** واضغط **Install**.
@@ -21,15 +20,19 @@ An official, lightweight **Kodi** repository featuring **50+ live Egyptian and A
 ---
 
 ### ✨ المميزات / Key Features
-* **بث مجاني ورسمي 100%:** جميع الروابط مأخوذة من البث المباشر الرسمي المفتوح للإذاعات بدون إعلانات أو اشتراكات.
-* **تصميم بصري متكامل:** بوستر مربع (`Icon`) وخلفية بانورامية عريضة (`Fanart`) لكل محطة إذاعية.
-* **تحديث تلقائي للقنوات والإضافة:** يتم تحديث قائمة الإذاعات (`stations.txt`) والإضافة تلقائياً عبر المستودع.
-* **متوافق مع:** Kodi 20 (Nexus) و Kodi 21 (Omega) على أجهزة Android TV و Windows و Linux.
+* **بث مجاني ورسمي 100% / 100% Free & Official Streams:** جميع الروابط مأخوذة من البث المباشر الرسمي المفتوح للإذاعات بدون إعلانات أو اشتراكات.
+* **تصميم بصري متكامل / Rich Visual Artwork:** بوستر مربع (`Icon`) وخلفية بانورامية عريضة (`Fanart`) لكل محطة إذاعية.
+* **تحديث تلقائي للقنوات والإضافة / Auto-Updates Enabled:** يتم تحديث قائمة الإذاعات (`stations.txt`) والإضافة تلقائياً عبر المستودع.
+* **متوافق مع / Compatible With:** Kodi 20 (Nexus) و Kodi 21 (Omega) على أجهزة Android TV و Windows و Linux.
+
+---
+
+### 🔗 روابط المستودع / Repository Links
+* **GitHub Repository:** https://github.com/QPIC100/RadioLogos
+* **Direct Repository Download:** https://github.com/QPIC100/RadioLogos/raw/main/repository.qpic100-2.0.0.zip
 
 ---
 
 ### 📦 الإصدارات الحالية / Current Versions
 * **Repository (`repository.qpic100`):** `v2.0.0`
 * **Add-on (`plugin.audio.arabicradio`):** `v3.0.1`
-*.
-7. افتح **QPIC100 Arabic Radio Repository** > **إضافات الموسيقى (Music add-ons)** > **Arabic Radio** واضغط **تثبيت (Install)**.
