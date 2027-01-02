@@ -1,67 +1,35 @@
 ![Arabic Radio Cover](fanart.jpg)
 
-# 📻 QPIC100 Arabic Radio Repository for Kodi
+![QPIC100 Arabic Radio Repository](https://githubusercontent.com)
 
-### 📥 [Download QPIC100 Arabic Radio Repository v2.0.0 (ZIP)](https://github.com)
+# 📻 QPIC100 Arabic & Egyptian Radio Repository for Kodi
 
-A cloud-powered Kodi audio repository and add-on designed to stream the best **Egyptian and Arab live radio stations** directly in Kodi with high-resolution square posters (`1:1`), widescreen fanart (`16:9`), station descriptions, and auto-colored bold station titles optimized for big-screen TV skins such as **Arctic Fuse 3**.
+مستودع رسمي وخفيف لبرنامج **Kodi** يضم أكثر من **50 إذاعة مصرية وعربية مباشرة** من المصادر الرسمية المفتوحة، مصمم خصيصاً ليعمل بسلاسة مع الشاشات الكبيرة والواجهات الحديثة مثل **Arctic Fuse 3** مع بوسترات وخلفيات عريضة (`Fanart`) ونبذة تعريفية لكل إذاعة.
 
----
-
-## ✨ Key Features
-
-* **Cloud-Updated Station List:** Stations, descriptions, and artwork update automatically from GitHub without needing to reinstall the add-on.
-* **Custom High-Res Artwork:** Tailored square logos (`1:1`) and widescreen fanart (`16:9`) crafted for crisp big-screen viewing.
-* **Auto-Colored Bold Titles:** Vibrant, eye-friendly bold station names that stand out cleanly against dark Kodi themes.
-* **Seamless Stream Support:** Built-in support for direct audio streams (`MP3`, `AAC`) as well as `HLS` (`.m3u8`) via InputStream Adaptive.
-* **Automatic Add-on Updates:** Installing the repository ensures you always receive the latest add-on features automatically.
+An official, lightweight **Kodi** repository featuring **50+ live Egyptian and Arabic radio stations** from free, publicly available streams—complete with custom square posters, widescreen fanart, and rich station descriptions.
 
 ---
 
-## 🚀 How to Install in Kodi
+### 📥 طريقة التثبيت / How to Install
 
-1. Open **Kodi** and go to **Settings** (gear icon) > **File manager**.
-2. Select **Add source** > click `<None>` and enter the exact repository source URL:
-   ```text
-   https://github.io
-   ```
-   *(Or download the repository zip directly using the link at the top of this page: `repository.qpic100.zip`).*
-3. Name the source **`QPIC100 Radio`** and click **OK**.
-4. Go back to the Kodi home screen and open **Add-ons** > **Install from zip file**.
-5. Select **`QPIC100 Radio`** and install **`repository.qpic100.zip`**.
-6. Wait for the *"Add-on installed"* notification, then select **Install from repository**.
-7. Open **QPIC100 Arabic Radio Repository** > **Music add-ons** > **Arabic Radio** and click **Install**.
-
----
----
-
-# 📻 مستودع وإضافة الإذاعات العربية والمصرية لبرنامج Kodi
-### 📥 [Download QPIC100 Arabic Radio Repository v2.0.0 (ZIP)](https://github.com)
-
-مستودع وإضافة سحابية لبرنامج **Kodi** تتيح لك الاستماع إلى نخبة من أشهر **الإذاعات المصرية والعربية المباشرة** بجودة عالية، مع تصميم احترافي يضم بوسترات مربعة (`1:1`) وخلفيات عريضة (`16:9` Fanart) ونبذة تعريفية لكل إذاعة، بالإضافة إلى عرض أسماء الإذاعات بالخط العريض وألوان متناسقة مريحة للعين على شاشات التلفزيون الكبيرة وواجهة **Arctic Fuse 3**.
+1. **حمّل ملف المستودع مباشرةً / Download the Repository ZIP:**
+   👉 **[Download repository.qpic100-2.0.0.zip](https://github.com)**
+2. افتح برنامج **Kodi** واذهب إلى **Add-ons** > **Install from zip file**.
+3. اختر ملف **`repository.qpic100-2.0.0.zip`** الذي قمت بتحميله وانتظر إشعار تثبيت المستودع.
+4. اذهب إلى **Install from repository** > **QPIC100 Repository** > **Music add-ons** > **Arabic Radio** واضغط **Install**.
 
 ---
 
-## ✨ أهم المميزات
-
-* **تحديث سحابي فوري للمحطات:** يتم تحديث قائمة الإذاعات وروابط البث والصور تلقائياً من GitHub دون الحاجة لإعادة تثبيت الإضافة.
-* **بوسترات وخلفيات عريضة مخصصة:** تصميمات عالية الدقة (`1:1` و `16:9`) مصممة خصيصاً للوضوح التام على الشاشات الكبيرة.
-* **أسماء إذاعات ملونة وبخط عريض:** تلوين تلقائي جذاب لأسماء المحطات لسهولة القراءة على الخلفيات الداكنة.
-* **دعم مختلف صيغ البث:** تشغيل مباشر لروابط الصوت (`MP3` و `AAC`) وروابط البث التكيفي (`HLS / .m3u8`).
-* **تحديثات تلقائية للإضافة:** بمجرد تثبيت المستودع، ستصلك أي تحسينات أو ميزات جديدة للإضافة تلقائياً داخل Kodi.
+### ✨ المميزات / Key Features
+* **بث مجاني ورسمي 100%:** جميع الروابط مأخوذة من البث المباشر الرسمي المفتوح للإذاعات بدون إعلانات أو اشتراكات.
+* **تصميم بصري متكامل:** بوستر مربع (`Icon`) وخلفية بانورامية عريضة (`Fanart`) لكل محطة إذاعية.
+* **تحديث تلقائي للقنوات والإضافة:** يتم تحديث قائمة الإذاعات (`stations.txt`) والإضافة تلقائياً عبر المستودع.
+* **متوافق مع:** Kodi 20 (Nexus) و Kodi 21 (Omega) على أجهزة Android TV و Windows و Linux.
 
 ---
 
-## 🚀 طريقة التثبيت في برنامج Kodi
-
-1. افتح برنامج **Kodi** واذهب إلى **الإعدادات (Settings)** > **مدير الملفات (File manager)**.
-2. اختر **إضافة مصدر (Add source)** > اضغط على `<None>` وأدخل رابط مصدر المستودع التالي:
-   ```text
-   https://github.io
-   ```
-   *(أو قم بتحميل ملف المستودع مباشرة من رابط التحميل في أعلى الصفحة باسم `repository.qpic100.zip`).*
-3. سمِّ المصدر **`QPIC100 Radio`** واضغط **OK**.
-4. ارجع إلى القائمة الرئيسية واذهب إلى **الإضافات (Add-ons)** > **التثبيت من ملف مضغوط (Install from zip file)**.
-5. اختر **`QPIC100 Radio`** ثم اضغط على ملف **`repository.qpic100.zip`** لتثبيت المستودع.
-6. بعد ظهور إشعار تثبيت المستودع، اختر **التثبيت من مستودع (Install from repository)**.
+### 📦 الإصدارات الحالية / Current Versions
+* **Repository (`repository.qpic100`):** `v2.0.0`
+* **Add-on (`plugin.audio.arabicradio`):** `v3.0.1`
+*.
 7. افتح **QPIC100 Arabic Radio Repository** > **إضافات الموسيقى (Music add-ons)** > **Arabic Radio** واضغط **تثبيت (Install)**.
